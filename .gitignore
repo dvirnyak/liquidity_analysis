@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.DS_Store
+.env
+.kaggle/
+
+# Data & artifacts (not shipped)
+data/raw/**/*.csv
+data/raw/**/*.zip
+data/raw/**/*.parquet
+data/processed/
+outputs/
+archive.zip
+*.docx
+
+# Keep structure
+!data/raw/kaggle_l2/.gitkeep
+!data/processed/.gitkeep

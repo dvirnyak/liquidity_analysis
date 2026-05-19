@@ -1,0 +1,27 @@
+symbol: BTCUSDT
+
+# Kaggle L2: fast42/btcusdt-l2-order-book-binance-128-188 (Aug 12–18)
+kaggle_dataset: fast42/btcusdt-l2-order-book-binance-128-188
+archive_zip: archive.zip
+
+l2_levels: 25
+top_k_depth: 5
+resample_freq: 1s
+max_l2_files: null
+
+rolling_window: 60
+volatility_horizon: 10
+kyle_window: 120
+
+var_confidence: 0.95
+run_var: true
+
+portfolio_size: 10.0
+execution_slices: 20
+impact_lambda: 0.0002
+almgren_gamma: 0.1
+
+stress_spread_quantile: 0.90
+normal_spread_quantile: 0.50
+random_seed: 42
+plot_max_points: 8000

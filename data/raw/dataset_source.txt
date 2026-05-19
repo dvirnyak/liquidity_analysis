@@ -1,0 +1,4 @@
+L2: Kaggle fast42/btcusdt-l2-order-book-binance-128-188
+Snapshots: 612
+Range: 2025-08-12 10:21:10.014000+00:00 — 2025-08-17 23:59:59.975000+00:00
+Signed flow: L2 depth-change proxy (no aggTrades)
